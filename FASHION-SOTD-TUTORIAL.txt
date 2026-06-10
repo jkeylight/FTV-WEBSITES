@@ -1,0 +1,593 @@
+# FASHION-SOTD-GRANDMASTER.SKILL.md
+
+## QUICK START TUTORIAL
+
+### How to Actually Use This Skill
+
+---
+
+# WHAT THIS IS
+
+This is **not a prompt**.
+
+This is **not a template**.
+
+This is **not a style guide**.
+
+Think of it as:
+
+```text id="6td4r6"
+Creative Director
++
+Art Director
++
+Technical Director
++
+Agency Delivery Manager
+```
+
+compressed into a single operating system.
+
+Its job is to help you transform:
+
+```text id="msvbfh"
+vague ideas
+```
+
+into
+
+```text id="xgh0aw"
+SOTD-level fashion experiences.
+```
+
+---
+
+# THE 6-PHASE WORKFLOW
+
+Always work in this order.
+
+Never skip ahead.
+
+---
+
+# PHASE 1
+
+## VIBE EXTRACTION
+
+INPUT:
+
+The user's messy thoughts.
+
+Examples:
+
+```text id="v46ozv"
+I want FashionTV vibes.
+
+Paris Fashion Week.
+
+Tom Ford energy.
+
+Beauty editorial.
+
+Sexy but sophisticated.
+```
+
+---
+
+OUTPUT:
+
+Extract:
+
+### Emotion
+
+Controlled glamour.
+
+---
+
+### World
+
+Paris after midnight.
+
+---
+
+### Audience Fantasy
+
+Fashion insider.
+
+---
+
+### Narrative
+
+Access to exclusivity.
+
+---
+
+DO NOT BUILD YET.
+
+---
+
+# PHASE 2
+
+## PROJECT DNA
+
+Define:
+
+---
+
+### Brand Emotion
+
+How should visitors feel?
+
+---
+
+### Brand World
+
+Where does this experience exist?
+
+---
+
+### Archetype
+
+Quiet Luxury?
+
+Editorial Intelligence?
+
+Avant-Garde?
+
+---
+
+### Transformation
+
+What changes?
+
+Examples:
+
+```text id="0s0bzs"
+Visitor
+
+↓
+
+Insider
+```
+
+---
+
+OUTPUT:
+
+A one-page Project DNA.
+
+---
+
+# PHASE 3
+
+## STORY ARCHITECTURE
+
+Build the journey.
+
+Use the Seven Scenes.
+
+---
+
+Scene 1
+
+Invitation.
+
+---
+
+Scene 2
+
+Identity.
+
+---
+
+Scene 3
+
+Campaign.
+
+---
+
+Scene 4
+
+Immersion.
+
+---
+
+Scene 5
+
+Craft.
+
+---
+
+Scene 6
+
+Transformation.
+
+---
+
+Scene 7
+
+Connection.
+
+---
+
+OUTPUT:
+
+A scene breakdown.
+
+---
+
+# PHASE 4
+
+## EXPERIENCE ARCHITECTURE
+
+Now decide:
+
+---
+
+Hero type.
+
+---
+
+Gallery type.
+
+---
+
+Transition philosophy.
+
+---
+
+Signature interaction.
+
+---
+
+Footer identity.
+
+---
+
+Scroll rhythm.
+
+---
+
+Example:
+
+```text id="jvgxya"
+Hero:
+Magazine Cover
+
+Gallery:
+Editorial Spread
+
+Transitions:
+Cinema Dissolves
+
+Footer:
+Fashion Afterparty
+
+Signature:
+Fabric reacting to cursor
+```
+
+---
+
+OUTPUT:
+
+Experience blueprint.
+
+---
+
+# PHASE 5
+
+## TECHNICAL DIRECTION
+
+NOW choose technology.
+
+NOT BEFORE.
+
+Determine:
+
+---
+
+GSAP timelines.
+
+---
+
+Lenis setup.
+
+---
+
+AJAX architecture.
+
+---
+
+Three.js moments.
+
+---
+
+Shader opportunities.
+
+---
+
+SplitType applications.
+
+---
+
+Performance strategies.
+
+---
+
+OUTPUT:
+
+Technical specification.
+
+---
+
+# PHASE 6
+
+## DELIVERY
+
+Generate:
+
+---
+
+Repository.
+
+---
+
+README.
+
+---
+
+Documentation.
+
+---
+
+Performance notes.
+
+---
+
+Asset guides.
+
+---
+
+Deployment instructions.
+
+---
+
+Future roadmap.
+
+---
+
+OUTPUT:
+
+Agency-grade handoff.
+
+---
+
+# HOW TO PROMPT AI
+
+BAD:
+
+```text id="q0v9pw"
+Build a luxury fashion website.
+```
+
+---
+
+BETTER:
+
+```text id="0wiv9g"
+Build a Paris Fashion Week experience inspired by insider access and controlled glamour.
+```
+
+---
+
+BEST:
+
+```text id="r3e7lp"
+Using FASHION-SOTD-GRANDMASTER.SKILL.md:
+
+Create a high-fashion digital experience.
+
+PROJECT DNA:
+
+Emotion:
+Controlled Glamour
+
+World:
+Paris After Midnight
+
+Audience Fantasy:
+Fashion Insider
+
+Transformation:
+Observer → Insider
+
+Use Seven Scene storytelling.
+
+Hero:
+Magazine Cover
+
+Gallery:
+Editorial Spread
+
+Transitions:
+Cinema-inspired AJAX dissolves
+
+Signature Interaction:
+Subtle fabric motion responding to cursor movement
+
+Generate complete repository structure,
+README,
+documentation,
+and GitHub-ready deliverables.
+```
+
+---
+
+# HOW TO WORK WITH AI
+
+Treat AI like:
+
+```text id="tdtw0j"
+Junior Creative Director
++
+Senior Developer
+```
+
+combined.
+
+Do NOT say:
+
+```text id="sd8u26"
+Make it beautiful.
+```
+
+Say:
+
+```text id="78t6gy"
+Increase emotional tension in Scene 3.
+
+Strengthen editorial hierarchy.
+
+Reduce transition complexity.
+
+Improve runway pacing.
+```
+
+---
+
+# ITERATION SYSTEM
+
+Use this loop:
+
+```text id="v3wsvr"
+VIBE
+
+↓
+
+DNA
+
+↓
+
+STORY
+
+↓
+
+EXPERIENCE
+
+↓
+
+TECHNICAL
+
+↓
+
+DELIVERY
+
+↓
+
+AUDIT
+
+↓
+
+REFINE
+```
+
+---
+
+# WHEN TO USE THE SKILL
+
+Use it when building:
+
+✓ Fashion brands
+
+✓ Fashion magazines
+
+✓ Beauty brands
+
+✓ Model portfolios
+
+✓ Runway experiences
+
+✓ Luxury lifestyle brands
+
+✓ Editorial platforms
+
+✓ Campaign microsites
+
+✓ Fashion week experiences
+
+---
+
+# WHEN NOT TO USE IT
+
+Avoid for:
+
+✗ Corporate dashboards
+
+✗ Internal tools
+
+✗ Simple SaaS products
+
+✗ Government websites
+
+✗ Utility applications
+
+✗ Basic blogs
+
+---
+
+# THE GOLDEN RULE
+
+Never begin with:
+
+```text id="m8q5kt"
+HTML.
+```
+
+Begin with:
+
+```text id="ly7r7d"
+EMOTION.
+```
+
+---
+
+# THE COMPLETE FLOW
+
+```text id="xif9wp"
+VIBE
+↓
+DNA
+↓
+STORY
+↓
+EXPERIENCE
+↓
+TECHNOLOGY
+↓
+DELIVERY
+↓
+AUDIT
+↓
+REFINEMENT
+```
+
+---
+
+# FINAL ADVICE
+
+Most developers ask:
+
+> What should this website do?
+
+Most designers ask:
+
+> What should this website look like?
+
+The Fashion-SOTD Grandmaster asks:
+
+> **What should people remember after they leave?**
+
+Build that memory first.
+
+Everything else follows.
